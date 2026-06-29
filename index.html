@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Regenduo Healthcare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Regenduo home">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        <span>REGENDUO</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#top">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#appointment">Appointment</a></li>
+        <li><a href="#feedback">Feedback</a></li>
+        <li><a href="#news">News</a></li>
+      </ul>
+
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <span class="toggle-track"><span class="toggle-thumb"></span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-pad">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow"><span>✦</span> Expert medical treatment</p>
+          <h1>Personalised Care For Optimal Health</h1>
+          <p class="hero-text">Regenduo offers practical resources and expert to help improve your overall health and wellbeing.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#appointment">Make an Appointment <span>→</span></a>
+            <a class="btn ghost" href="#services">Explore Services</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Doctor speaking with a patient">
+          <div class="decor decor-top"></div>
+          <div class="decor decor-bottom"></div>
+          <img src="Asset/doctor-png.png" alt="Doctor consulting with a patient" />
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Healthcare highlights">
+      <div class="container stats-grid">
+        <article class="stat-card">
+          <div class="stat-icon">⚕</div>
+          <h3>High quality care</h3>
+          <p>Experienced healthcare professionals dedicated to providing exceptional care.</p>
+        </article>
+        <article class="stat-card">
+          <div class="stat-icon">◷</div>
+          <h3>24/7 hour services</h3>
+          <p>Dedicated to providing round-the-clock healthcare services and support.</p>
+        </article>
+        <article class="stat-card">
+          <div class="stat-icon">🏅</div>
+          <h3>5+ experienced year</h3>
+          <p>Providing healthcare services for 5+, with a focus on patient satisfaction.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="quality section-pad" id="about">
+      <div class="container quality-grid">
+        <div>
+          <p class="mini-title">Our commitment</p>
+          <h2>The Best Quality Service For Your Family</h2>
+        </div>
+        <div class="quality-copy">
+          <p>With our healthcare service, you can rest assured that your family's health and wellbeing are in good hands, as we strive to offer nothing but the highest quality care.</p>
+          <a class="btn primary small" href="#services">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section-pad-top" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <p class="mini-title">Services</p>
+          <h2>Healthcare support made simple</h2>
+          <p>Choose from our trusted care services designed for families, patients and everyday wellbeing.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-icon">✚</span>
+            <h3>Primary Care</h3>
+            <p>We provide basic healthcare services such as routine checkups, screenings and immunizations.</p>
+            <a href="#appointment">Learn more</a>
+          </article>
+          <article class="service-card">
+            <span class="service-icon">✣</span>
+            <h3>Emergency Care</h3>
+            <p>Experienced personnels on ground at all times in case of emergency situations.</p>
+            <a href="#appointment">Learn more</a>
+          </article>
+          <article class="service-card">
+            <span class="service-icon">💊</span>
+            <h3>Pharmaceutical Care</h3>
+            <p>Our pharmaceutical care team is dedicated to helping you achieve your health goals.</p>
+            <a href="#appointment">Learn more</a>
+          </article>
+          <article class="service-card">
+            <span class="service-icon">🥗</span>
+            <h3>Nutritional Support</h3>
+            <p>Our healthcare organization helps you improve your health and wellbeing with nutritional support.</p>
+            <a href="#appointment">Learn more</a>
+          </article>
+          <article class="service-card">
+            <span class="service-icon">🔬</span>
+            <h3>Laboratory &amp; diagnostic care</h3>
+            <p>Experience reliable and professional Laboratory &amp; Diagnostic Care with us.</p>
+            <a href="#appointment">Learn more</a>
+          </article>
+          <article class="service-card">
+            <span class="service-icon">🧠</span>
+            <h3>Physical &amp; mental therapy</h3>
+            <p>Our physical and mental therapy services are tailored to your specific needs and goals.</p>
+            <a href="#appointment">Learn more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="appointment section-pad" id="appointment">
+      <div class="container appointment-grid">
+        <div class="appointment-card">
+          <p class="mini-title">Book a visit</p>
+          <h2>Make An Appointment</h2>
+          <p>Don't wait, book your appointment today and take the first step towards a healthier you!</p>
+
+          <form class="appointment-form" id="appointmentForm">
+            <label>
+              <span>First name</span>
+              <input type="text" name="firstName" placeholder="First name*" required>
+            </label>
+            <label>
+              <span>Last name</span>
+              <input type="text" name="lastName" placeholder="Last name*" required>
+            </label>
+            <label>
+              <span>Phone number</span>
+              <input type="tel" name="phone" placeholder="Phone number*" required>
+            </label>
+            <label>
+              <span>Appointment date</span>
+              <input type="date" name="date" required>
+            </label>
+            <label class="full">
+              <span>Message</span>
+              <textarea name="message" placeholder="Message*" rows="5" required></textarea>
+            </label>
+            <button class="btn primary" type="submit">Make an Appointment</button>
+            <p class="form-note" id="formNote" role="status"></p>
+          </form>
+        </div>
+
+        <div class="appointment-image">
+          <img src="Asset/woman-doctor-png.png" alt="Doctor writing patient notes" />
+        </div>
+      </div>
+    </section>
+
+    <section class="feedback" id="feedback">
+      <div class="container feedback-wrap">
+        <div class="section-heading light left">
+          <h2>Our Customer Feedback</h2>
+          <p>Don't take our word for it. Trust our Customer.</p>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <div class="person">
+              <div class="avatar">DR</div>
+              <div>
+                <h3>Darlene Robertson</h3>
+                <p class="stars">★★★★★</p>
+              </div>
+            </div>
+            <p>I had a great experience at Regenduo. The doctors and nurses were attentive and thorough, and they went out of their way to make sure I was comfortable and well-cared for.</p>
+          </article>
+          <article class="testimonial-card">
+            <div class="person">
+              <div class="avatar">MM</div>
+              <div>
+                <h3>Marvin McKinny</h3>
+                <p class="stars">★★★★★</p>
+              </div>
+            </div>
+            <p>I had a great experience at Regenduo. The doctors and nurses were attentive and thorough, and they went out of their way to make sure I was comfortable and well-cared for.</p>
+          </article>
+          <article class="testimonial-card">
+            <div class="person">
+              <div class="avatar">DR</div>
+              <div>
+                <h3>Dianne Russell</h3>
+                <p class="stars">★★★★★</p>
+              </div>
+            </div>
+            <p>I had a great experience at Regenduo. The doctors and nurses were attentive and thorough, and they went out of their way to make sure I was comfortable and well-cared for.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="news section-pad" id="news">
+      <div class="container">
+        <div class="section-heading">
+          <p class="mini-title">Health articles</p>
+          <h2>Latest Tips and News</h2>
+          <p>Keep up with the latest healthcare news and tips to stay healthy and informed.</p>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card">
+            <img src="Asset/fruits-png.png" alt="Fruit juice and fresh fruits" />
+            <div class="blog-content">
+              <p class="category">Fruits <span>• 5 mins read</span></p>
+              <h3>Simple juice recipes to boost your immune system</h3>
+              <p>When it comes to your juices, you want to ingest the highest quality out there. The organic certification ensures your juices are natural, pesticide-free, and GMO-free...</p>
+              <a href="#">Read More</a>
+            </div>
+          </article>
+          <article class="blog-card">
+            <img src="Asset/virus-png.png" alt="Virus cells illustration" />
+            <div class="blog-content">
+              <p class="category">Virus <span>• 5 mins read</span></p>
+              <h3>How Pandemics Leave the Poor Even Farther Behind</h3>
+              <p>The COVID-19 crisis is now widely seen as the greatest economic calamity since the Great Depression. In January, the IMF expected global income to grow 3 percent...</p>
+              <a href="#">Read More</a>
+            </div>
+          </article>
+          <article class="blog-card">
+            <img src="Asset/medicine-png.png" alt="Different medicines on a medical tray" />
+            <div class="blog-content">
+              <p class="category">Medicine <span>• 5 mins read</span></p>
+              <h3>Responsible e-Prescribing Needs e-Discontinuation</h3>
+              <p>Implementation of electronic prescribing, also known as e-prescribing, has been one of the successes of health information technology and an advance in health care...</p>
+              <a href="#">Read More</a>
+            </div>
+          </article>
+        </div>
+        <div class="center"><a class="btn primary small" href="#news">View Blog</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand light-brand" href="#top">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          <span>REGENDUO</span>
+        </a>
+        <p>GITTECH, Along, Ikeja inside, Lagos state</p>
+        <p><a href="mailto:teranmiraifedon1@gmail.com">teranmiraifedon1@gmail.com</a></p>
+        <p><a href="tel:+2349034162367">(+234) 9034162367</a></p>
+        <div class="socials" aria-label="Social links">
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Quick links</h3>
+        <a href="#about">Our Doctors</a>
+        <a href="#footer">Contact us</a>
+        <a href="#appointment">Book an Appointment</a>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <a href="#about">About us</a>
+        <a href="#">Help Center</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+      <div>
+        <h3>Departments</h3>
+        <a href="#services">Neurosurgery</a>
+        <a href="#services">Cardiologist</a>
+        <a href="#services">Radiologist</a>
+        <a href="#services">Therapy</a>
+      </div>
+      <div>
+        <h3>Resources</h3>
+        <a href="#">Guide</a>
+        <a href="#news">Blog</a>
+        <a href="#feedback">Customer stories</a>
+        <a href="#">Help center</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Regenduo. Healthcare service website redesign assignment.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
